@@ -1,2 +1,3 @@
-# app
-An app template with CI/CD and best practices.
+# app-py
+
+A Python app template with CI/CD and best practices.
